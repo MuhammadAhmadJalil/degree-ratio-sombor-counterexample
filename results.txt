@@ -1,0 +1,10 @@
+Vertices: 2501; edges: 2500; connected tree: yes
+Degree counts: {1: 300, 2: 2100, 4: 100, 100: 1}
+Edge types: {(2, 1): 300, (2, 2): 1800, (4, 2): 300, (100, 4): 100}
+Counterexample: q >= 100, DRSO < 6560
+Counterexample ratio > 5/328 > 1/75
+Universal quadratic constant: 10788/25
+Center degrees checked: 2499 (2 through 2500)
+Minimum rational spider margin: 2158/5 (k=76)
+Every spider ratio < 1/75
+All exact checks passed.
